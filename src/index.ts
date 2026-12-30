@@ -1,7 +1,6 @@
-import { greet, wrapInArray } from "./exercises/01-basics.js";
+// Array
 
-const message = greet({ name: "TypeScript", level: "beginner" });
-console.log(message);
+const array = [4, 5, 6, 8, 9];
+let i = 0;
 
-const wrapped = wrapInArray(42);
-console.log("Wrapped:", wrapped);
+console.log(array);
